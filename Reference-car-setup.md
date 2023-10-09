@@ -71,6 +71,7 @@ Or `sudo pip3 install rplidar-roboticia`
   you may see "Got xxx measurements" messages
 
 [Encoder test]
-- 
+- `cd test_encoder` <br>
+ 
 
    

@@ -72,9 +72,12 @@ Or `sudo pip3 install rplidar-roboticia`
 
 [Encoder test]
 - `cd test_encoder` <br>
-- `python speed_observer2.py`
+- `python speed_observer2.py` <br>
   you may see encoder counts and velocity
 
+[Actuation test]
+- connect battery 
+- aaa
 
 
    

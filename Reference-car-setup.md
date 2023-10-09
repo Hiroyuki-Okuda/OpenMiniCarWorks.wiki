@@ -10,9 +10,11 @@ Initial user: adrccar
 Initial pass: adpi2023 
 
 ## [Setup]
-1. Update OS
+1. Connect internet : Wifi / Ethernet
+
+2. Update OS
 `sudo apt-update`
 `sudo apt-upgrade`
 
 
-2. 
+3. 

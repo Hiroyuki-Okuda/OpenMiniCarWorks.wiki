@@ -80,8 +80,21 @@ Or `sudo pip3 install rplidar-roboticia`
 - `cd test_PWM`
 - `python key_jog.py`
 - main switch on <br>
-  (hearing beep; servo & speed controller alert when PWM signal for neutral position is missing)
-   
+  (beep sound; servo & speed controller alert when PWM signal for neutral position is missing)
+- Push keiboard to operate.  <br>
+  -- 'a':steer left
+  -- 'd':steer right 
+  -- 's':speeding up 
+  -- 'w':speeding down 
+  -- 'n':return to neutral 
+  -- 'enter': finish
+- Take note for the following values and threasholds
+  -- Steering / Speed controller neutral (around 9.6 to 10.1)
+  -- Steering left-max, right-max 
+  -- Speed forward-max, backward-max
 
-
+ [Note]<br>
+ - You need 'double action' for backward driving; 'back'->'neutral'->'back' command enables backward driving 
+ - Beep sounds means lacking of the PWM signal. Check the connection and pin# for PWM
+  
    

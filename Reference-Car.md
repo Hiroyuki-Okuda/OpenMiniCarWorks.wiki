@@ -6,6 +6,7 @@ https://www.rc-champ.co.jp/net-car/index.php?main_page=product_info&products_id=
 
 ### [Lidar]
 [RP Lidar A1M8-R6 : 12m, 360deg, 2-10Hz, USB powered](https://www.slamtec.ai/home/rplidar_a1/)
+
 [Slamtech](https://www.slamtec.com/en/Lidar/A1/)
 
 ### [Camera]

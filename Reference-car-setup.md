@@ -18,6 +18,6 @@ Initial pass: adpi2023
 `sudo apt upgrade`<br>
 
 3. (日本語化)
-
+Menu -> Preferenecs ->
 
 3. 

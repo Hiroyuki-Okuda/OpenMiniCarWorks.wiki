@@ -48,8 +48,9 @@ Setup RPLidar A1M8 for python<br>
 `pip install rplidar-roboticia`
 Or `sudo pip3 install rplidar-roboticia`
 
-6. Open CV
+6. Open CV <br>
 `pip install opencv-python`
+
 
 
 

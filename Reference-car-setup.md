@@ -20,4 +20,18 @@ Initial pass: adpi2023
 3. (日本語化)
 [[日本語化]]
 
-3. 
+4. Camera setup 
+check camera availability
+
+`vcgencmd get_camera`
+
+may return 
+`supported=0 detected=0, libcamera interfaces=0`
+
+**if `supported` is 0**
+ - open "/boot/config.txt" file 
+ - add following in [all] section at last of the file
+   `dtoverlay=imx219`
+   (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
+ 
+ 

@@ -30,6 +30,7 @@ check camera availability
    (`sudo geany /boot/config.txt`)
 
  - add following in [all] section at last of the file<br>
+   `[all]`<br>
    `dtoverlay=imx219`<br>
    (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
  

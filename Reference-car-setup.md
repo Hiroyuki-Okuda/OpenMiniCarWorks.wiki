@@ -76,8 +76,12 @@ Or `sudo pip3 install rplidar-roboticia`
   you may see encoder counts and velocity
 
 [Actuation test]
-- connect battery 
-- aaa
+- connect battery of RC Car
+- `cd test_PWM`
+- `python key_jog.py`
+- main switch on <br>
+  (hearing beep; servo & speed controller alert when PWM signal for neutral position is missing)
+   
 
 
    

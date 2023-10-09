@@ -36,9 +36,9 @@ may return
    `dtoverlay=imx219`<br>
    (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
  
- - update camera libraries
-   `sudo apt install -y python3-libcamera`
-   `pip3 install picamera2 --upgrade` 
+ - update camera libraries<br>
+   `sudo apt install -y python3-libcamera`<br>
+   `pip3 install picamera2 --upgrade` <br>
 
  - reboot
  - testing camera<bt>

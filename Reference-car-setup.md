@@ -17,6 +17,7 @@ Initial pass: adpi2023
 `sudo apt update`<br>
 `sudo apt upgrade`<br>
 
+3. (日本語化)
 
 
 3. 

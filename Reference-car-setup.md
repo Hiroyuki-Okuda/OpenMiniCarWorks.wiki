@@ -13,6 +13,7 @@ Initial pass: adpi2023
 1. Connect internet : Wifi / Ethernet
 
 2. Update OS
+
 `sudo apt-update`
 `sudo apt-upgrade`
 

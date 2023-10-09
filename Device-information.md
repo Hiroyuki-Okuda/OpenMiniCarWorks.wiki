@@ -6,5 +6,7 @@
 
 [RPLidar A2M8](https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/blob/main/mechanical/TT02Parts/rplidar/LD208_SLAMTEC_rplidar_datasheet_A2M8_v1.0_en.pdf)
 
+### Camera
 
+[Freenove 5MP Camera - imx219](https://github.com/Freenove/Freenove_Camera_Module_for_Raspberry_Pi)
 

@@ -39,6 +39,7 @@ may return
  - update camera libraries<br>
    `sudo apt install -y python3-libcamera`<br>
    `pip3 install picamera2 --upgrade` <br>
+   `sudo apt upgrade`<br>
 
  - reboot
  - testing camera<bt>

@@ -1,6 +1,6 @@
 # AD-RC Car TT02 Ver.1.00 Setup
 
-### [OS]
+## [OS]
 Raspberry Pi OS / Raspberry Pi Imager
 https://www.raspberrypi.com/software/
 
@@ -9,4 +9,10 @@ Raspberry Pi OS (32-bit) : 2023-05-03 Released
 Initial user: adrccar
 Initial pass: adpi2023 
 
-### [Setup]
+## [Setup]
+1. Update OS
+`sudo apt-update`
+`sudo apt-upgrade`
+
+
+2. 

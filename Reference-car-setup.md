@@ -62,16 +62,19 @@ Or `sudo pip3 install rplidar-roboticia`
 
 [camera test]
 - `cd test_camera`<br> 
-  `python camera_test.py` <br>
+- `python camera_test.py` <br>
   you may find 'test.jpg' if camera works.
 
 [Lidar test]
 - `cd test_lidar` <br>
-  `python RPLidarA1M8_test.py`<br>
+- `python RPLidarA1M8_test.py`<br>
   you may see "Got xxx measurements" messages
 
 [Encoder test]
 - `cd test_encoder` <br>
- 
+- `python speed_observer2.py`
+  you may see encoder counts and velocity
+
+
 
    

@@ -29,9 +29,13 @@ may return
 `supported=0 detected=0, libcamera interfaces=0`
 
 **if `supported` is 0**
- - open "/boot/config.txt" file 
+ - open "/boot/config.txt" file with admin permission
+   (`sudo geany /boot/config.txt`)
+
  - add following in [all] section at last of the file
+
    `dtoverlay=imx219`
+
    (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
  
  

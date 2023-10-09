@@ -1,5 +1,6 @@
 ## AD-RC Car TT02 Ver. 1
 
+![ADRCCarTT02V1: Lidar, Camera and RasPi setup on TAMIYA TT02](https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/blob/main/mechanical/Photo/ADRCCarTT02V1.00.jpg)
 
 ### [Body]
 TT02 WRT/GR Yaris

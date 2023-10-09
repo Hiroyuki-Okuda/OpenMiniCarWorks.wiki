@@ -1,3 +1,3 @@
 * [[Home]]
-* [[Home]]
-* [[Home]]
+* [[Device information]]
+* [[Reference Car]]

@@ -53,12 +53,13 @@ Or `sudo pip3 install rplidar-roboticia`
 
 
 
-
+### Device Tests 
 10. Get AD-RC Car repository for test<br>
 `adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks.git`
 
 11. Do tests <br>
 `cd OpenMiniCarWorks/scripts/device_test/rccar_tests`<br>
+
 [camera test]
 - `cd test_camera`<br> 
   `python camera_test.py` <br>

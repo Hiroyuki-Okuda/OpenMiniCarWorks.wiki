@@ -23,12 +23,9 @@ Initial pass: adpi2023
 4. Camera setup 
 check camera availability
 
-`vcgencmd get_camera`
+`cameralib-hello`
 
-may return 
-`supported=0 detected=0, libcamera interfaces=0`
-
-**if `supported` is 0**
+**if `cameralib-hello` does not work**
  - open "/boot/config.txt" file with admin permission
    (`sudo geany /boot/config.txt`)
 

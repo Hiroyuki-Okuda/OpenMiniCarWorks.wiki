@@ -32,10 +32,16 @@ may return
  - open "/boot/config.txt" file with admin permission
    (`sudo geany /boot/config.txt`)
 
- - add following in [all] section at last of the file
-
-   `dtoverlay=imx219`
-
+ - add following in [all] section at last of the file<br>
+   `dtoverlay=imx219`<br>
    (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
  
- 
+ - update camera libraries
+   `sudo apt install -y python3-libcamera`
+   `pip3 install picamera2 --upgrade` 
+
+ - reboot
+ - testing camera<bt>
+   `libcamera-hello`
+
+

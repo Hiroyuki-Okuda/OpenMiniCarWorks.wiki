@@ -43,6 +43,32 @@ check camera availability
  - testing camera<bt>
    `libcamera-hello`
 
-10. Get AD-RC Car repository <br>
-`adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/`
+5. Lidar setup
+Setup RPLidar A1M8 for python<br>
+`pip install rplidar-roboticia`
+Or `sudo pip3 install rplidar-roboticia`
 
+6. Open CV
+`pip install opencv-python`
+
+
+
+10. Get AD-RC Car repository for test<br>
+`adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks.git`
+
+11. Do tests <br>
+`cd OpenMiniCarWorks/scripts/device_test/rccar_tests`<br>
+[camera test]
+- `cd test_camera`<br> 
+  `python camera_test.py` <br>
+  you may find 'test.jpg' if camera works.
+
+[Lidar test]
+- `cd test_lidar` <br>
+  `python RPLidarA1M8_test.py`<br>
+  you may see "Got xxx measurements" messages
+
+[Encoder test]
+- 
+
+   

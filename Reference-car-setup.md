@@ -14,7 +14,7 @@ Initial pass: adpi2023
 
 2. Update OS
 
-`sudo apt-update`
+`sudo apt-update`<br>
 `sudo apt-upgrade`
 
 

@@ -43,4 +43,6 @@ check camera availability
  - testing camera<bt>
    `libcamera-hello`
 
+10. Get AD-RC Car repository <br>
+`adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/`
 

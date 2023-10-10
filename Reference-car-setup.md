@@ -53,6 +53,7 @@ Or `sudo pip3 install rplidar-roboticia`
 numpyとatlasを準備する
 `pip3 install numpy --upgrade` <br>
 `sudo apt install libatlas3-base` <br>
+`sudo apt-get install libopenblas-base` <br>
 `sudo apt install python3-opencv` <br>
 
 (下記はなぜかものすごい時間がかかったうえ，失敗した) <br>

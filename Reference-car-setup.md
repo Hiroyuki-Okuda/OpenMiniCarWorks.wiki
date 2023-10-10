@@ -16,6 +16,7 @@ Initial pass: adpi2023
 
 `sudo apt update`<br>
 `sudo apt upgrade`<br>
+`sudo pip install --upgrade pip`<br>
 
 3. (日本語化)
 [[日本語化]]
@@ -49,6 +50,12 @@ Setup RPLidar A1M8 for python<br>
 Or `sudo pip3 install rplidar-roboticia`
 
 6. Open CV <br>
+numpyとatlasを準備する
+`pip3 install numpy --upgrade` <br>
+`sudo apt install libatlas3-base` <br>
+`sudo apt install python3-opencv` <br>
+
+(下記はなぜかものすごい時間がかかったうえ，失敗した) <br>
 `pip install opencv-python`
 
 

@@ -44,6 +44,17 @@ check camera availability
  - testing camera<bt>
    `libcamera-hello`
 
+Test legacy camera interface<br>
+`vcgencmd get_camera`<br>
+supported=1, detected=0, libcamera interface=1 <br>
+(detected can be 0. supported and interface must be 1.)
+
+**if `supported or interface = 0**
+  config and enable legacy camera <br>
+  `sudo raspi-config` <br>
+  3. Interfaces -> 1. Legacy camera -> enable -> reboot <br>
+  then, check `vcgencmd get_camera` again.
+
 5. Lidar setup
 Setup RPLidar A1M8 for python<br>
 `pip install rplidar-roboticia`

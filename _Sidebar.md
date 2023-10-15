@@ -1,3 +1,5 @@
 * [[Home]]
 * [[Reference Car]]
+** [[Reference Car Setup]]
 * [[Device information]]
+** [[Tips]]

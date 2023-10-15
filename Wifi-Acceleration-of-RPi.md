@@ -1,0 +1,26 @@
+# Wifi Acceleration
+
+Wifi of the Raspberry Pi sometime respond very slowly.
+Two ways to fix.
+
+## Approach 1
+Use following command to disable power management feature;
+
+`sudo iwconfig wlan0 power off`
+
+## Approach 2
+Fix the options for network interface;
+
+`sudo vim /etc/modprobe.d/8192cu.conf`
+
+Edit and write as follows;
+
+`# Disable power saving`
+`options 8192cu rtw_power_mgnt=0 rtw_enusbss=1 rtw_ips_mode=1`
+
+Save it and reboot
+`sudo reboot`
+
+
+
+

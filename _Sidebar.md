@@ -9,3 +9,4 @@ Reference car
 ***
 Tips
 * [[日本語化]]
+* [[Wifi Acceleration of RPi]]

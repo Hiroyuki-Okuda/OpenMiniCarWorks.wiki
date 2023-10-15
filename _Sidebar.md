@@ -1,6 +1,11 @@
 * [[Home]]
+
+***
+Reference car
 * [[Reference Car]]
 * [[Reference Car Setup]]
 * [[Device information]]
-* [[Tips]]
-*    [[日本語化]]
+
+***
+Tips
+* [[日本語化]]

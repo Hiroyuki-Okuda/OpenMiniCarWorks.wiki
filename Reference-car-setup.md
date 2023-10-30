@@ -21,7 +21,10 @@ Initial pass: adpi2023
 3. (日本語化)
 [[日本語化]]
 
+
+***
 4. Camera setup 
+
 check camera availability
 
 `cameralib-hello`
@@ -55,11 +58,13 @@ supported=1, detected=0, libcamera interface=1 <br>
   3. Interfaces -> 1. Legacy camera -> enable -> reboot <br>
   then, check `vcgencmd get_camera` again.
 
+***
 5. Lidar setup
 Setup RPLidar A1M8 for python<br>
 `pip install rplidar-roboticia`
 Or `sudo pip3 install rplidar-roboticia`
 
+***
 6. Open CV <br>
 numpyとatlasを準備する
 `pip3 install numpy --upgrade` <br>

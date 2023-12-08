@@ -114,6 +114,9 @@ execute the following command to extend the buffer:
 - `python RPLidarA1M8_test.py`<br>
   you may see "Got xxx measurements" messages
 
+* if you find the error `ttyUSB0` not found, please check and change micro-USB cable 
+to connect RPLidar A1. The power supply to RPLidar can be a problem.
+
 [Encoder test]
 - `cd test_encoder` <br>
 - `python speed_observer2.py` <br>

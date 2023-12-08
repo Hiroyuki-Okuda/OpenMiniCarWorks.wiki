@@ -4,7 +4,14 @@
 Raspberry Pi OS / Raspberry Pi Imager
 https://www.raspberrypi.com/software/
 
-Raspberry Pi OS (32-bit) : 2023-05-03 Released 
+### ADRC-Car Ver. 1.0
+Raspberry Pi OS (32-bit) Bullseye : 2023-05-03 Released 
+[https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-32-bit](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-32-bit)
+
+### ADRC-Car Ver. 1.1
+Raspberry Pi OS (Legacy:Bullseye) with desktop : 2023-05-03 Released 
+[https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-64-bit](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-64-bit)
+
 
 Initial user: adrccar
 Initial pass: adpi2023 

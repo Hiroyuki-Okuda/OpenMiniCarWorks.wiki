@@ -16,6 +16,7 @@ Fix the options for network interface;
 Edit and write as follows;
 
 ``# Disable power saving``
+
 ``options 8192cu rtw_power_mgnt=0 rtw_enusbss=1 rtw_ips_mode=1``
 
 Save it and reboot

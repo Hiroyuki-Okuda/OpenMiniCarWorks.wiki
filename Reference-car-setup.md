@@ -87,7 +87,19 @@ numpyとatlasを準備する
 
 ### [Device Tests] 
 10. Get AD-RC Car repository for test<br>
+Here use home directory for testing for example.<br>
 `adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/`
+
+* if you have the error like:
+
+`fetch-pack: unexpected disconnect while reading sideband packet`
+`fatal: early EOF`
+`fatal: index-pack failed`
+
+execute the following command to extend the buffer:
+
+`sudo git config --global http.postBuffer 524288000`
+
 
 11. Do tests <br>
 `cd OpenMiniCarWorks/scripts/device_test/rccar_tests`<br>

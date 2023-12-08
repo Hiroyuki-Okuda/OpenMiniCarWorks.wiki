@@ -8,6 +8,15 @@ Use following command to disable power management feature;
 
 `sudo iwconfig wlan0 power off`
 
+to make the setting permanent, open the startup commands' script 
+
+`sudo geany /etc/rc.local`
+
+and write below before 'exit' statement:
+
+`sudo iwconfig wlan0 power off`
+
+
 ## Approach 2
 Fix the options for network interface;
 

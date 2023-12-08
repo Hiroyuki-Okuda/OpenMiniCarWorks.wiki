@@ -13,6 +13,10 @@ Fix the options for network interface;
 
 `sudo vim /etc/modprobe.d/8192cu.conf`
 
+or
+
+`sudo geany /etc/modprobe.d/8192cu.conf`
+
 Edit and write as follows;
 
 ``# Disable power saving``<br>

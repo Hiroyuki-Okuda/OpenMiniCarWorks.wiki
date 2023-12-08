@@ -92,9 +92,9 @@ Here use home directory for testing for example.<br>
 
 * if you have the error like:
 
-`fetch-pack: unexpected disconnect while reading sideband packet`
-`fatal: early EOF`
-`fatal: index-pack failed`
+`fetch-pack: unexpected disconnect while reading sideband packet`<br>
+`fatal: early EOF`<br>
+`fatal: index-pack failed`<br>
 
 execute the following command to extend the buffer:
 

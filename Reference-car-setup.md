@@ -25,7 +25,7 @@ Initial pass: adpi2023
 `sudo apt upgrade`<br>
 `sudo pip install --upgrade pip`<br>
 
-3. (日本語化)
+3. (Language)
 [[日本語化]]
 
 
@@ -74,6 +74,7 @@ Or `sudo pip3 install rplidar-roboticia`
 ***
 6. Open CV <br>
 numpyとatlasを準備する
+
 `pip3 install numpy --upgrade` <br>
 `sudo apt install libatlas3-base` <br>
 `sudo apt-get install libopenblas-base` <br>
@@ -86,7 +87,7 @@ numpyとatlasを準備する
 
 ### [Device Tests] 
 10. Get AD-RC Car repository for test<br>
-`adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks.git`
+`adrrccar@raspberrypi:~ $ git clone https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/`
 
 11. Do tests <br>
 `cd OpenMiniCarWorks/scripts/device_test/rccar_tests`<br>

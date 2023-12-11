@@ -88,21 +88,20 @@ setup numpy and atlas
 
 (normally not necessary)
 
-`sudo apt install pigpio python3-pigpio
+``sudo apt install pigpio python3-pigpio`
 
 set auto launch pidpiod
 
-`sudo systemctl enable pigpiod.service 
+``sudo systemctl enable pigpiod.service 
 
 or open the auto-exec setting file
 
-`sudo geany /etc/rc.local
+``sudo geany /etc/rc.local
 
 and write "pipiod" before exit command
 
-`pidpiod
-
-`exit 0
+``pidpiod
+``exit 0
 
 
 ### [Device Tests] 

@@ -100,7 +100,8 @@ or open the auto-exec setting file
 
 and write "pipiod" before exit command
 
-`pidpiod<br>
+`pidpiod
+
 `exit 0
 
 

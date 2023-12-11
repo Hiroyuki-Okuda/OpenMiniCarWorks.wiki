@@ -73,7 +73,7 @@ Or `sudo pip3 install rplidar-roboticia`
 
 ***
 6. Open CV <br>
-numpyとatlasを準備する
+setup numpy and atlas
 
 `pip3 install numpy --upgrade` <br>
 `sudo apt install libatlas3-base` <br>
@@ -83,6 +83,25 @@ numpyとatlasを準備する
 (下記はなぜかものすごい時間がかかったうえ，失敗した) <br>
 `pip install opencv-python`
 
+***
+7. pigpio setup
+
+(normally not necessary)
+
+`sudo apt install pigpio python3-pigpio
+
+set auto launch pidpiod
+
+`sudo systemctl enable pigpiod.service 
+
+or open the auto-exec setting file
+
+`sudo geany /etc/rc.local
+
+and write "pipiod" before exit command
+
+`pidpiod
+`exit 0
 
 
 ### [Device Tests] 

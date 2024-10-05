@@ -3,7 +3,7 @@
 ![ADRCCarTT02V1: Lidar, Camera and RasPi setup on TAMIYA TT02](https://github.com/Hiroyuki-Okuda/OpenMiniCarWorks/blob/main/mechanical/Photo/ADRCCarTT02V1.00.jpg)
 
 ### [Body]
-TAMIYA TT02 Chasis series タミヤ TT02シャーシシリーズ
+TAMIYA TT02 Chasis series
 https://www.tamiya.com/japan/products/product_info_ex.html?genre_item=0111
 
 Ref car: TT02 WRT/GR Yaris
@@ -29,4 +29,7 @@ https://www.raspberrypi.com/products/camera-module-3/
 
 ### [OS]
 [Raspberry Pi OS](https://www.raspberrypi.com/software/)
+
+### [Stages]
+[MODECO LLC. Platform kit: MDCK-T02PFSv2](https://modeco-ad.jp/jpn/modecar/platform_set/)
 

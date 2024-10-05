@@ -4,17 +4,11 @@
 Raspberry Pi OS / Raspberry Pi Imager
 https://www.raspberrypi.com/software/
 
-### ADRC-Car Ver. 1.0
 Raspberry Pi OS (32-bit) Bullseye : 2023-05-03 Released 
 [https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-32-bit](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-32-bit)
 
-### ADRC-Car Ver. 1.1
 Raspberry Pi OS (Legacy:Bullseye) with desktop : 2023-05-03 Released 
 [https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-64-bit](https://www.raspberrypi.com/software/operating-systems/#raspberry-pi-os-legacy-64-bit)
-
-
-Initial user: adrccar
-Initial pass: adpi2023 
 
 ## [Setup]
 1. Connect internet : Wifi / Ethernet
@@ -42,9 +36,11 @@ check camera availability
 
  - add following in [all] section at last of the file<br>
    `[all]`<br>
-   `dtoverlay=imx219`<br>
+   `dtoverlay=imx708`<br>
    (see also [ラズパイの【libcamera】を使ってみた。](https://qiita.com/yutaka_m/items/019d05a19b206cbcf571))
- 
+   Frenove camera: `dtoverlay=imx219`<br> 
+   Raspberry Pi Camera V3:  `dtoverlay=imx708`<br> 
+
  - update camera libraries<br>
    `sudo apt install -y python3-libcamera`<br>
    `pip3 install picamera2 --upgrade` <br>
